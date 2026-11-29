@@ -1,7 +1,7 @@
 {
- "waktu": "2026-11-29T05:28:50+00:00",
+ "waktu": "2026-11-29T20:04:18+00:00",
  "hasil": "berhasil",
- "potret": 220,
+ "potret": 221,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 220,
- "naik": 10,
+ "total_potret": 221,
+ "naik": 9,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
-   "ubah": 50.3,
-   "selisih": 3.4
-  },
-  {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 41.7,
-   "selisih": 25.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
-   "ubah": 30.0,
-   "selisih": 3.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "Nami Usopp DON Card 2 Set World Unification OP18 Promo - One Piece TCG - Sealed",
-   "ubah": 25.0,
-   "selisih": 5.0
+   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
+   "ubah": 675.4,
+   "selisih": 108.0
   },
   {
    "pasar": "arttoy",
    "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
-   "ubah": 23.1,
-   "selisih": 3.0
+   "ubah": 87.6,
+   "selisih": 14.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
+   "ubah": 50.0,
+   "selisih": 7.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 44.5,
+   "selisih": 4.0
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Bowie Knife | Doppler (Factory New)",
+   "ubah": 12.0,
+   "selisih": 153.29
   }
  ]
 }
