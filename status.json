@@ -1,7 +1,7 @@
 {
- "waktu": "2026-11-29T20:04:18+00:00",
+ "waktu": "2026-11-30T05:59:37+00:00",
  "hasil": "berhasil",
- "potret": 221,
+ "potret": 222,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 221,
- "naik": 9,
+ "total_potret": 222,
+ "naik": 6,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
-   "ubah": 675.4,
-   "selisih": 108.0
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 431.5,
+   "selisih": 69.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
-   "ubah": 87.6,
-   "selisih": 14.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
-   "ubah": 50.0,
-   "selisih": 7.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
+   "nama": "POP MART x Labubu The Monsters One Piece Series Figure Sealed Bag in Open Box",
+   "ubah": 35.4,
+   "selisih": 4.25
   },
   {
    "pasar": "cs2",
-   "nama": "★ Bowie Knife | Doppler (Factory New)",
-   "ubah": 12.0,
-   "selisih": 153.29
+   "nama": "★ Karambit | Doppler (Factory New)",
+   "ubah": 35.4,
+   "selisih": 432.19
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Butterfly Knife | Slaughter (Factory New)",
+   "ubah": 2.9,
+   "selisih": 35.12
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Butterfly Knife | Marble Fade (Factory New)",
+   "ubah": 2.5,
+   "selisih": 32.25
   }
  ]
 }
