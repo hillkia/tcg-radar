@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-01T01:22:29+00:00",
+ "waktu": "2026-12-01T14:06:52+00:00",
  "hasil": "berhasil",
- "potret": 223,
- "barang": 260,
+ "potret": 224,
+ "barang": 240,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 223,
- "naik": 9,
+ "total_potret": 224,
+ "naik": 5,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
-   "ubah": 87.6,
-   "selisih": 14.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "AlolanHype ~ Custom One Piece Anime Nami Waifu Non-TCG Card",
-   "ubah": 25.1,
-   "selisih": 1.0
+   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
+   "ubah": 479.2,
+   "selisih": 91.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 20.0,
-   "selisih": 2.0
+   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
+   "ubah": 25.0,
+   "selisih": 4.0
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Superconductor (Field-Tested)",
-   "ubah": 15.0,
-   "selisih": 254.57
+   "pasar": "onepiece",
+   "nama": "Monkey.D.Luffy OP05-060 ONE PIECE Tcg Card Game NM PURPLE Leader",
+   "ubah": 17.6,
+   "selisih": 1.49
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Slaughter (Factory New)",
-   "ubah": 12.4,
-   "selisih": 154.89
+   "pasar": "onepiece",
+   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
+   "ubah": 17.6,
+   "selisih": 1.79
+  },
+  {
+   "pasar": "onepiece",
+   "nama": "Nami OP08-106 SR ONE PIECE Tcg Card Game NM YELLOW",
+   "ubah": 17.6,
+   "selisih": 1.04
   }
  ]
 }
