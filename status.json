@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-02T10:20:48+00:00",
+ "waktu": "2026-12-02T19:57:13+00:00",
  "hasil": "berhasil",
- "potret": 225,
+ "potret": 226,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,21 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 225,
- "naik": 9,
+ "total_potret": 226,
+ "naik": 2,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
-   "ubah": 46.7,
-   "selisih": 14.0
+   "pasar": "onepiece",
+   "nama": "Roronoa Zoro OP12-020 ONE PIECE Tcg Card Game NM GREEN Leader",
+   "ubah": 328.1,
+   "selisih": 4.56
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 25.0,
-   "selisih": 3.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Lazy Yoga Series Figure Sealed Bag in Open Box",
-   "ubah": 21.2,
-   "selisih": 2.33
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu V1 Exciting Macaron – The Monsters Series – Blind Box AUTHENTIC",
-   "ubah": 15.9,
-   "selisih": 2.55
+   "pasar": "cs2",
+   "nama": "AWP | Desert Hydra (Factory New)",
+   "ubah": 4.5,
+   "selisih": 82.82
   }
  ]
 }
