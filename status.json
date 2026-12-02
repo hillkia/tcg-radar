@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-01T14:06:52+00:00",
+ "waktu": "2026-12-02T10:20:48+00:00",
  "hasil": "berhasil",
- "potret": 224,
- "barang": 240,
+ "potret": 225,
+ "barang": 260,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 224,
- "naik": 5,
+ "total_potret": 225,
+ "naik": 9,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
-   "ubah": 479.2,
-   "selisih": 91.0
+   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
+   "ubah": 46.7,
+   "selisih": 14.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
-   "ubah": 25.0,
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 44.5,
    "selisih": 4.0
   },
   {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy OP05-060 ONE PIECE Tcg Card Game NM PURPLE Leader",
-   "ubah": 17.6,
-   "selisih": 1.49
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
+   "ubah": 25.0,
+   "selisih": 3.0
   },
   {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
-   "ubah": 17.6,
-   "selisih": 1.79
+   "pasar": "arttoy",
+   "nama": "POP MART x Labubu The Monsters Lazy Yoga Series Figure Sealed Bag in Open Box",
+   "ubah": 21.2,
+   "selisih": 2.33
   },
   {
-   "pasar": "onepiece",
-   "nama": "Nami OP08-106 SR ONE PIECE Tcg Card Game NM YELLOW",
-   "ubah": 17.6,
-   "selisih": 1.04
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu V1 Exciting Macaron – The Monsters Series – Blind Box AUTHENTIC",
+   "ubah": 15.9,
+   "selisih": 2.55
   }
  ]
 }
