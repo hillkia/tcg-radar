@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-02T19:57:13+00:00",
+ "waktu": "2026-12-03T14:41:26+00:00",
  "hasil": "berhasil",
- "potret": 226,
- "barang": 260,
+ "potret": 227,
+ "barang": 220,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,21 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 226,
- "naik": 2,
+ "total_potret": 227,
+ "naik": 8,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "onepiece",
-   "nama": "Roronoa Zoro OP12-020 ONE PIECE Tcg Card Game NM GREEN Leader",
-   "ubah": 328.1,
-   "selisih": 4.56
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 300.2,
+   "selisih": 48.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
+   "ubah": 87.6,
+   "selisih": 14.0
   },
   {
    "pasar": "cs2",
-   "nama": "AWP | Desert Hydra (Factory New)",
-   "ubah": 4.5,
-   "selisih": 82.82
+   "nama": "★ Skeleton Knife | Doppler (Factory New)",
+   "ubah": 49.7,
+   "selisih": 657.81
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Sport Gloves | Pandora's Box (Field-Tested)",
+   "ubah": 17.3,
+   "selisih": 645.41
+  },
+  {
+   "pasar": "onepiece",
+   "nama": "PSL One Piece TCG Luffy WT100 Leader + 10 DON Set Gold Foil Weekly Shonen Jump",
+   "ubah": 15.5,
+   "selisih": 20.0
   }
  ]
 }
