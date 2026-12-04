@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-03T23:36:43+00:00",
+ "waktu": "2026-12-04T12:51:09+00:00",
  "hasil": "berhasil",
- "potret": 228,
+ "potret": 229,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 228,
- "naik": 8,
+ "total_potret": 229,
+ "naik": 9,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
-   "ubah": 71.9,
-   "selisih": 5.0
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
+   "ubah": 87.6,
+   "selisih": 14.0
+  },
+  {
+   "pasar": "cs2",
+   "nama": "AK-47 | Gold Arabesque (Field-Tested)",
+   "ubah": 31.8,
+   "selisih": 514.1
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 25.1,
+   "selisih": 4.01
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 25.0,
    "selisih": 4.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
-   "ubah": 43.3,
-   "selisih": 13.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
-   "ubah": 27.9,
-   "selisih": 24.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 25.0,
-   "selisih": 3.0
+   "nama": "POP MART x Labubu The Monsters Lazy Yoga Series Figure Sealed Bag in Open Box",
+   "ubah": 10.0,
+   "selisih": 1.0
   }
  ]
 }
