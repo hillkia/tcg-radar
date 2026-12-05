@@ -1,49 +1,50 @@
 {
- "waktu": "2026-12-05T05:54:00+00:00",
+ "waktu": "2026-12-05T20:00:37+00:00",
  "hasil": "berhasil",
- "potret": 231,
- "barang": 260,
+ "potret": 232,
+ "barang": 200,
  "hidup": [
-  "pokemon",
   "mtg",
   "cs2",
   "arttoy",
   "onepiece"
  ],
- "mati": {},
- "total_potret": 231,
- "naik": 6,
+ "mati": {
+  "pokemon": "pokemontcg.io: HTTP Error 502: Bad Gateway (5 percobaan)"
+ },
+ "total_potret": 232,
+ "naik": 9,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
-   "ubah": 479.2,
-   "selisih": 91.0
+   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
+   "ubah": 50.1,
+   "selisih": 5.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 400.2,
-   "selisih": 68.0
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 44.5,
+   "selisih": 4.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
-   "ubah": 65.4,
-   "selisih": 17.0
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 25.1,
+   "selisih": 4.01
   },
   {
    "pasar": "cs2",
    "nama": "★ Sport Gloves | Pandora's Box (Field-Tested)",
-   "ubah": 18.0,
-   "selisih": 667.2
+   "ubah": 19.9,
+   "selisih": 872.9
   },
   {
    "pasar": "cs2",
-   "nama": "★ StatTrak™ Butterfly Knife | Fade (Factory New)",
-   "ubah": 3.6,
-   "selisih": 69.47
+   "nama": "★ Specialist Gloves | Crimson Kimono (Field-Tested)",
+   "ubah": 14.6,
+   "selisih": 253.32
   }
  ]
 }
