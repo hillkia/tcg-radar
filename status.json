@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-06T05:41:14+00:00",
+ "waktu": "2026-12-06T19:59:42+00:00",
  "hasil": "berhasil",
- "potret": 233,
+ "potret": 234,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 233,
- "naik": 5,
+ "total_potret": 234,
+ "naik": 10,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 275.2,
-   "selisih": 44.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "One Piece Trading Card 30 Pack Deluxe Booster Box Anime TCG OP-WA201 NEW 2023",
-   "ubah": 37.0,
-   "selisih": 4.59
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Lazy Yoga Series Figure Sealed Bag in Open Box",
-   "ubah": 10.0,
-   "selisih": 1.0
-  },
-  {
-   "pasar": "mtg",
-   "nama": "Ravages of War (PTK)",
-   "ubah": 3.6,
-   "selisih": 9.01
+   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
+   "ubah": 40.0,
+   "selisih": 6.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Talon Knife | Doppler (Factory New)",
-   "ubah": 2.6,
-   "selisih": 37.49
+   "nama": "M4A1-S | Hot Rod (Factory New)",
+   "ubah": 38.1,
+   "selisih": 558.95
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
+   "ubah": 27.5,
+   "selisih": 453.18
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Sport Gloves | Superconductor (Field-Tested)",
+   "ubah": 12.5,
+   "selisih": 243.08
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Karambit | Gamma Doppler (Factory New)",
+   "ubah": 10.3,
+   "selisih": 155.69
   }
  ]
 }
