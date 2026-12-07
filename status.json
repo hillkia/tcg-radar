@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-06T19:59:42+00:00",
+ "waktu": "2026-12-07T06:01:51+00:00",
  "hasil": "berhasil",
- "potret": 234,
+ "potret": 235,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 234,
- "naik": 10,
+ "total_potret": 235,
+ "naik": 7,
  "catatan": "",
  "naik_teratas": [
   {
+   "pasar": "onepiece",
+   "nama": "One Piece Trading Card 30 Pack Deluxe Booster Box Anime TCG OP-WA201 NEW 2023",
+   "ubah": 37.0,
+   "selisih": 4.59
+  },
+  {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
-   "ubah": 40.0,
-   "selisih": 6.0
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 30.0,
+   "selisih": 3.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 18.8,
+   "selisih": 3.0
   },
   {
    "pasar": "cs2",
    "nama": "M4A1-S | Hot Rod (Factory New)",
-   "ubah": 38.1,
-   "selisih": 558.95
+   "ubah": 7.9,
+   "selisih": 160.38
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
-   "ubah": 27.5,
-   "selisih": 453.18
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Superconductor (Field-Tested)",
-   "ubah": 12.5,
-   "selisih": 243.08
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Karambit | Gamma Doppler (Factory New)",
-   "ubah": 10.3,
-   "selisih": 155.69
+   "pasar": "mtg",
+   "nama": "Chaos Orb (2ED)",
+   "ubah": 4.3,
+   "selisih": 50.89
   }
  ]
 }
