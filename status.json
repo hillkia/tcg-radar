@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-08T01:30:23+00:00",
+ "waktu": "2026-12-08T09:43:06+00:00",
  "hasil": "berhasil",
- "potret": 236,
+ "potret": 237,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 236,
- "naik": 14,
+ "total_potret": 237,
+ "naik": 11,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 50.1,
-   "selisih": 5.0
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Pandora's Box (Field-Tested)",
-   "ubah": 20.2,
-   "selisih": 883.21
+   "nama": "POP MART Labubu THE MONSTERS COCA-COLA SERIES-Vinyl Face Plush Figure Plush Doll",
+   "ubah": 520.2,
+   "selisih": 130.0
   },
   {
    "pasar": "arttoy",
-   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
-   "ubah": 15.8,
-   "selisih": 3.0
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 233.5,
+   "selisih": 42.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 66.7,
+   "selisih": 6.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Fade (Factory New)",
-   "ubah": 12.4,
-   "selisih": 219.21
+   "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
+   "ubah": 28.3,
+   "selisih": 605.94
   },
   {
-   "pasar": "mtg",
-   "nama": "Shahrazad (ARN)",
-   "ubah": 11.6,
-   "selisih": 55.33
+   "pasar": "onepiece",
+   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
+   "ubah": 23.9,
+   "selisih": 22.0
   }
  ]
 }
