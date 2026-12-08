@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-08T09:43:06+00:00",
+ "waktu": "2026-12-08T23:15:12+00:00",
  "hasil": "berhasil",
- "potret": 237,
+ "potret": 238,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 237,
- "naik": 11,
+ "total_potret": 238,
+ "naik": 14,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu THE MONSTERS COCA-COLA SERIES-Vinyl Face Plush Figure Plush Doll",
-   "ubah": 520.2,
-   "selisih": 130.0
+   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
+   "ubah": 59.3,
+   "selisih": 16.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 233.5,
-   "selisih": 42.0
+   "nama": "Pop Mart Labubu x Pronounce Wings of Fortune Vinyl Purple Plush Figure NEW ",
+   "ubah": 20.0,
+   "selisih": 4.99
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 66.7,
-   "selisih": 6.0
+   "pasar": "cs2",
+   "nama": "★ Specialist Gloves | Crimson Kimono (Field-Tested)",
+   "ubah": 17.2,
+   "selisih": 254.8
   },
   {
    "pasar": "cs2",
    "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
-   "ubah": 28.3,
-   "selisih": 605.94
+   "ubah": 12.2,
+   "selisih": 336.01
   },
   {
-   "pasar": "onepiece",
-   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
-   "ubah": 23.9,
-   "selisih": 22.0
+   "pasar": "arttoy",
+   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
+   "ubah": 10.0,
+   "selisih": 1.0
   }
  ]
 }
