@@ -1,50 +1,49 @@
 {
- "waktu": "2026-12-09T09:29:13+00:00",
+ "waktu": "2026-12-10T02:34:44+00:00",
  "hasil": "berhasil",
- "potret": 239,
- "barang": 200,
+ "potret": 240,
+ "barang": 260,
  "hidup": [
+  "pokemon",
   "mtg",
   "cs2",
   "arttoy",
   "onepiece"
  ],
- "mati": {
-  "pokemon": "pokemontcg.io: HTTP Error 502: Bad Gateway (5 percobaan)"
- },
- "total_potret": 239,
- "naik": 8,
+ "mati": {},
+ "total_potret": 240,
+ "naik": 6,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 275.2,
-   "selisih": 44.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
-   "ubah": 60.6,
-   "selisih": 43.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "One Piece Trading Card 30 Pack Deluxe Booster Box Anime TCG OP-WA201 NEW 2023",
-   "ubah": 49.7,
-   "selisih": 8.45
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 20.0,
+   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
+   "ubah": 18.2,
    "selisih": 2.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Sport Gloves | Arid (Field-Tested)",
-   "ubah": 14.1,
-   "selisih": 196.7
+   "nama": "★ Sport Gloves | Ultra Violent (Minimal Wear)",
+   "ubah": 3.2,
+   "selisih": 54.39
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Karambit | Gamma Doppler (Factory New)",
+   "ubah": 3.1,
+   "selisih": 47.68
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Butterfly Knife | Slaughter (Factory New)",
+   "ubah": 2.0,
+   "selisih": 30.67
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Karambit | Fade (Factory New)",
+   "ubah": 1.6,
+   "selisih": 25.41
   }
  ]
 }
