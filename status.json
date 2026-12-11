@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-11T05:28:55+00:00",
+ "waktu": "2026-12-11T13:32:47+00:00",
  "hasil": "berhasil",
- "potret": 242,
+ "potret": 243,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 242,
- "naik": 10,
+ "total_potret": 243,
+ "naik": 7,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
-   "ubah": 40.0,
-   "selisih": 6.0
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 550.3,
+   "selisih": 110.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 233.5,
+   "selisih": 42.0
   },
   {
    "pasar": "onepiece",
-   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
-   "ubah": 29.6,
-   "selisih": 21.0
+   "nama": "Roronoa Zoro OP12-020 Alt Art - One Piece TCG English Card Near Mint - ST32",
+   "ubah": 17.7,
+   "selisih": 1.95
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters One Piece Series Figure Sealed Bag in Open Box",
-   "ubah": 16.7,
-   "selisih": 2.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 15.4,
-   "selisih": 2.0
+   "pasar": "onepiece",
+   "nama": "Luffy-Tarou ST18-005 (Monkey.D.Luffy) Holo Foil -  One Piece TCG English Card NM",
+   "ubah": 17.6,
+   "selisih": 1.8
   },
   {
    "pasar": "cs2",
-   "nama": "Souvenir AWP | Desert Hydra (Factory New)",
-   "ubah": 13.2,
-   "selisih": 254.08
+   "nama": "★ Karambit | Gamma Doppler (Factory New)",
+   "ubah": 4.1,
+   "selisih": 63.94
   }
  ]
 }
