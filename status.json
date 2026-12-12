@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-12T05:23:34+00:00",
+ "waktu": "2026-12-12T13:34:40+00:00",
  "hasil": "berhasil",
- "potret": 244,
- "barang": 220,
+ "potret": 245,
+ "barang": 260,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 244,
- "naik": 10,
+ "total_potret": 245,
+ "naik": 8,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 50.1,
-   "selisih": 5.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
-   "ubah": 26.7,
-   "selisih": 4.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART LABUBU The Monsters Big Into Energy - US SELLER - SHIP FAST",
-   "ubah": 9.5,
-   "selisih": 2.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "PSL One Piece TCG Monkey D Luffy WT100 Leader Gold Foil Weekly Shonen Jump Japan",
-   "ubah": 7.6,
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 37.5,
    "selisih": 6.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Specialist Gloves | Crimson Kimono (Field-Tested)",
-   "ubah": 4.5,
-   "selisih": 77.42
+   "nama": "★ Sport Gloves | Ultra Violent (Minimal Wear)",
+   "ubah": 10.3,
+   "selisih": 163.01
+  },
+  {
+   "pasar": "cs2",
+   "nama": "AK-47 | Gold Arabesque (Factory New)",
+   "ubah": 9.3,
+   "selisih": 220.2
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Butterfly Knife | Fade (Factory New)",
+   "ubah": 8.7,
+   "selisih": 226.33
+  },
+  {
+   "pasar": "onepiece",
+   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
+   "ubah": 7.0,
+   "selisih": 6.0
   }
  ]
 }
