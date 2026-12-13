@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-13T04:01:04+00:00",
+ "waktu": "2026-12-13T11:32:15+00:00",
  "hasil": "berhasil",
- "potret": 246,
+ "potret": 247,
  "barang": 200,
  "hidup": [
   "mtg",
@@ -10,41 +10,41 @@
   "onepiece"
  ],
  "mati": {
-  "pokemon": "pokemontcg.io: HTTP Error 500: Internal Server Error (5 percobaan)"
+  "pokemon": "pokemontcg.io: HTTP Error 502: Bad Gateway (5 percobaan)"
  },
- "total_potret": 246,
- "naik": 5,
+ "total_potret": 247,
+ "naik": 8,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
    "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 66.7,
-   "selisih": 6.0
+   "ubah": 300.2,
+   "selisih": 45.0
   },
   {
    "pasar": "arttoy",
-   "nama": "Pop Mart Labubu x Pronounce Wings of Fortune Vinyl Plush Figure Sealed NEW USA",
-   "ubah": 13.6,
-   "selisih": 3.0
+   "nama": "POP MART Labubu The Monsters Coca Cola Coke Series Confirmed Figure (Sealed Bag)",
+   "ubah": 72.2,
+   "selisih": 65.0
   },
   {
-   "pasar": "cs2",
-   "nama": "Glock-18 | Fade (Factory New)",
-   "ubah": 10.5,
-   "selisih": 172.98
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
+   "ubah": 50.1,
+   "selisih": 5.0
   },
   {
-   "pasar": "cs2",
-   "nama": "AK-47 | Gold Arabesque (Factory New)",
-   "ubah": 6.1,
-   "selisih": 156.5
+   "pasar": "arttoy",
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 25.0,
+   "selisih": 4.0
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Karambit | Fade (Factory New)",
-   "ubah": 1.7,
-   "selisih": 27.26
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 25.0,
+   "selisih": 4.0
   }
  ]
 }
