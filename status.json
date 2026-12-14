@@ -1,50 +1,49 @@
 {
- "waktu": "2026-12-13T11:32:15+00:00",
+ "waktu": "2026-12-14T03:27:23+00:00",
  "hasil": "berhasil",
- "potret": 247,
- "barang": 200,
+ "potret": 248,
+ "barang": 260,
  "hidup": [
+  "pokemon",
   "mtg",
   "cs2",
   "arttoy",
   "onepiece"
  ],
- "mati": {
-  "pokemon": "pokemontcg.io: HTTP Error 502: Bad Gateway (5 percobaan)"
- },
- "total_potret": 247,
- "naik": 8,
+ "mati": {},
+ "total_potret": 248,
+ "naik": 5,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 300.2,
-   "selisih": 45.0
+   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
+   "ubah": 59.3,
+   "selisih": 16.0
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Coca Cola Coke Series Confirmed Figure (Sealed Bag)",
-   "ubah": 72.2,
-   "selisih": 65.0
+   "pasar": "cs2",
+   "nama": "★ StatTrak™ Butterfly Knife | Slaughter (Factory New)",
+   "ubah": 6.1,
+   "selisih": 79.56
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 50.1,
-   "selisih": 5.0
+   "pasar": "cs2",
+   "nama": "Souvenir AWP | Desert Hydra (Factory New)",
+   "ubah": 4.8,
+   "selisih": 94.92
   },
   {
-   "pasar": "arttoy",
-   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
-   "ubah": 25.0,
+   "pasar": "onepiece",
+   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
+   "ubah": 4.5,
    "selisih": 4.0
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 25.0,
-   "selisih": 4.0
+   "pasar": "cs2",
+   "nama": "Glock-18 | Fade (Factory New)",
+   "ubah": 1.8,
+   "selisih": 33.38
   }
  ]
 }
