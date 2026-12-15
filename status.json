@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-15T09:41:13+00:00",
+ "waktu": "2026-12-15T18:11:09+00:00",
  "hasil": "berhasil",
- "potret": 250,
+ "potret": 251,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,38 +11,38 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 250,
- "naik": 11,
+ "total_potret": 251,
+ "naik": 7,
  "catatan": "",
  "naik_teratas": [
   {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
+   "ubah": 352.8,
+   "selisih": 67.0
+  },
+  {
    "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
-   "ubah": 71.9,
-   "selisih": 5.0
+   "nama": "Roronoa Zoro OP12-020 ONE PIECE Tcg Card Game NM GREEN Leader",
+   "ubah": 117.6,
+   "selisih": 7.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 50.1,
-   "selisih": 5.0
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 44.5,
+   "selisih": 4.0
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Specialist Gloves | Crimson Kimono (Field-Tested)",
-   "ubah": 38.1,
-   "selisih": 622.72
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Doppler (Factory New)",
-   "ubah": 32.1,
-   "selisih": 555.01
+   "pasar": "onepiece",
+   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
+   "ubah": 23.9,
+   "selisih": 22.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 18.8,
+   "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
+   "ubah": 23.1,
    "selisih": 3.0
   }
  ]
