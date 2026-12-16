@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-16T10:56:34+00:00",
+ "waktu": "2026-12-16T20:52:04+00:00",
  "hasil": "berhasil",
- "potret": 253,
+ "potret": 254,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,33 +11,33 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 253,
+ "total_potret": 254,
  "naik": 4,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 233.5,
-   "selisih": 42.0
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 44.5,
+   "selisih": 4.0
+  },
+  {
+   "pasar": "cs2",
+   "nama": "AK-47 | Gold Arabesque (Factory New)",
+   "ubah": 10.3,
+   "selisih": 245.44
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
-   "ubah": 18.2,
-   "selisih": 2.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
-   "ubah": 7.0,
-   "selisih": 6.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Big Into Energy Hope Plush Doll Sealed Bag Open Box",
-   "ubah": 3.8,
+   "nama": "POP MART x Labubu The Monsters Lazy Yoga Series Figure Sealed Bag in Open Box",
+   "ubah": 10.0,
    "selisih": 1.0
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Butterfly Knife | Fade (Factory New)",
+   "ubah": 1.2,
+   "selisih": 27.18
   }
  ]
 }
