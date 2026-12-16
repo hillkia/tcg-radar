@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-15T18:11:09+00:00",
+ "waktu": "2026-12-16T05:40:40+00:00",
  "hasil": "berhasil",
- "potret": 251,
+ "potret": 252,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 251,
- "naik": 7,
+ "total_potret": 252,
+ "naik": 12,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
-   "ubah": 352.8,
-   "selisih": 67.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "Roronoa Zoro OP12-020 ONE PIECE Tcg Card Game NM GREEN Leader",
-   "ubah": 117.6,
-   "selisih": 7.0
+   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
+   "ubah": 675.4,
+   "selisih": 108.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
-   "ubah": 23.9,
-   "selisih": 22.0
+   "nama": "POP MART Labubu THE MONSTERS COCA-COLA SERIES-Vinyl Face Plush Figure Plush Doll",
+   "ubah": 520.2,
+   "selisih": 130.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
-   "ubah": 23.1,
-   "selisih": 3.0
+   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
+   "ubah": 50.1,
+   "selisih": 5.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
+   "ubah": 40.0,
+   "selisih": 6.0
+  },
+  {
+   "pasar": "cs2",
+   "nama": "AWP | Desert Hydra (Factory New)",
+   "ubah": 19.8,
+   "selisih": 377.2
   }
  ]
 }
