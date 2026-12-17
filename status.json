@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-17T04:33:54+00:00",
+ "waktu": "2026-12-17T17:45:31+00:00",
  "hasil": "berhasil",
- "potret": 255,
- "barang": 220,
+ "potret": 256,
+ "barang": 260,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 255,
- "naik": 7,
+ "total_potret": 256,
+ "naik": 5,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
-   "ubah": 40.0,
-   "selisih": 6.0
+   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
+   "ubah": 470.2,
+   "selisih": 94.0
   },
   {
    "pasar": "arttoy",
-   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
-   "ubah": 25.0,
+   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
+   "ubah": 44.5,
    "selisih": 4.0
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters One Piece Series Figure Sealed Bag in Open Box",
-   "ubah": 16.7,
-   "selisih": 2.0
+   "pasar": "cs2",
+   "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
+   "ubah": 19.4,
+   "selisih": 350.04
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
-   "ubah": 10.0,
-   "selisih": 1.0
+   "pasar": "mtg",
+   "nama": "Shahrazad (ARN)",
+   "ubah": 7.3,
+   "selisih": 38.92
   },
   {
    "pasar": "cs2",
-   "nama": "Souvenir AWP | Desert Hydra (Minimal Wear)",
-   "ubah": 9.7,
-   "selisih": 132.06
+   "nama": "★ Butterfly Knife | Gamma Doppler (Factory New)",
+   "ubah": 3.8,
+   "selisih": 59.15
   }
  ]
 }
