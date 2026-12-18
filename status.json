@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-17T17:45:31+00:00",
+ "waktu": "2026-12-18T03:50:43+00:00",
  "hasil": "berhasil",
- "potret": 256,
+ "potret": 257,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 256,
- "naik": 5,
+ "total_potret": 257,
+ "naik": 6,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Exciting Macaron Series Plush Figure Plush Dolls",
-   "ubah": 470.2,
-   "selisih": 94.0
+   "pasar": "cs2",
+   "nama": "★ Talon Knife | Doppler (Factory New)",
+   "ubah": 82.7,
+   "selisih": 1123.57
   },
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
+   "pasar": "onepiece",
+   "nama": "Monkey.D.Luffy P-099 Alt Art 4th Anniversary Promo - One Piece TCG English Card",
+   "ubah": 17.6,
+   "selisih": 2.1
   },
   {
    "pasar": "cs2",
-   "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
-   "ubah": 19.4,
-   "selisih": 350.04
-  },
-  {
-   "pasar": "mtg",
-   "nama": "Shahrazad (ARN)",
-   "ubah": 7.3,
-   "selisih": 38.92
+   "nama": "★ Karambit | Doppler (Factory New)",
+   "ubah": 6.2,
+   "selisih": 75.61
   },
   {
    "pasar": "cs2",
    "nama": "★ Butterfly Knife | Gamma Doppler (Factory New)",
-   "ubah": 3.8,
-   "selisih": 59.15
+   "ubah": 4.4,
+   "selisih": 70.7
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Butterfly Knife | Marble Fade (Factory New)",
+   "ubah": 4.0,
+   "selisih": 49.51
   }
  ]
 }
