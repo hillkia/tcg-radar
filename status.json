@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-18T03:50:43+00:00",
+ "waktu": "2026-12-18T17:29:33+00:00",
  "hasil": "berhasil",
- "potret": 257,
+ "potret": 258,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 257,
- "naik": 6,
+ "total_potret": 258,
+ "naik": 8,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "cs2",
-   "nama": "★ Talon Knife | Doppler (Factory New)",
-   "ubah": 82.7,
-   "selisih": 1123.57
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
+   "ubah": 40.0,
+   "selisih": 6.0
   },
   {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy P-099 Alt Art 4th Anniversary Promo - One Piece TCG English Card",
-   "ubah": 17.6,
-   "selisih": 2.1
+   "pasar": "mtg",
+   "nama": "Dong Zhou, the Tyrant (PTK)",
+   "ubah": 24.7,
+   "selisih": 57.4
   },
   {
    "pasar": "cs2",
-   "nama": "★ Karambit | Doppler (Factory New)",
-   "ubah": 6.2,
-   "selisih": 75.61
+   "nama": "★ M9 Bayonet | Doppler (Factory New)",
+   "ubah": 15.3,
+   "selisih": 184.12
   },
   {
    "pasar": "cs2",
    "nama": "★ Butterfly Knife | Gamma Doppler (Factory New)",
-   "ubah": 4.4,
-   "selisih": 70.7
+   "ubah": 10.1,
+   "selisih": 169.51
   },
   {
    "pasar": "cs2",
    "nama": "★ Butterfly Knife | Marble Fade (Factory New)",
-   "ubah": 4.0,
-   "selisih": 49.51
+   "ubah": 5.0,
+   "selisih": 64.36
   }
  ]
 }
