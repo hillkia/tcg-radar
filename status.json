@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-19T03:46:29+00:00",
+ "waktu": "2026-12-19T16:39:56+00:00",
  "hasil": "berhasil",
- "potret": 259,
- "barang": 240,
+ "potret": 260,
+ "barang": 260,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 259,
- "naik": 5,
+ "total_potret": 260,
+ "naik": 9,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
-   "ubah": 65.4,
-   "selisih": 17.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 20.0,
-   "selisih": 2.0
+   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
+   "ubah": 675.4,
+   "selisih": 108.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Marble Fade (Factory New)",
-   "ubah": 4.2,
-   "selisih": 57.13
+   "nama": "AWP | Desert Hydra (Factory New)",
+   "ubah": 19.6,
+   "selisih": 372.83
+  },
+  {
+   "pasar": "mtg",
+   "nama": "Forcefield (2ED)",
+   "ubah": 12.5,
+   "selisih": 36.47
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART x Labubu The Monsters Lazy Yoga Series Figure Sealed Bag in Open Box",
+   "ubah": 10.0,
+   "selisih": 1.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Fade (Factory New)",
-   "ubah": 1.2,
-   "selisih": 27.14
+   "nama": "★ StatTrak™ Butterfly Knife",
+   "ubah": 9.8,
+   "selisih": 127.98
   }
  ]
 }
