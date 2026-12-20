@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-19T16:39:56+00:00",
+ "waktu": "2026-12-20T03:32:52+00:00",
  "hasil": "berhasil",
- "potret": 260,
+ "potret": 261,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 260,
- "naik": 9,
+ "total_potret": 261,
+ "naik": 7,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
-   "ubah": 675.4,
-   "selisih": 108.0
-  },
-  {
-   "pasar": "cs2",
-   "nama": "AWP | Desert Hydra (Factory New)",
-   "ubah": 19.6,
-   "selisih": 372.83
-  },
-  {
-   "pasar": "mtg",
-   "nama": "Forcefield (2ED)",
-   "ubah": 12.5,
-   "selisih": 36.47
+   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
+   "ubah": 60.1,
+   "selisih": 6.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Lazy Yoga Series Figure Sealed Bag in Open Box",
-   "ubah": 10.0,
-   "selisih": 1.0
+   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
+   "ubah": 53.6,
+   "selisih": 15.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ StatTrak™ Butterfly Knife",
-   "ubah": 9.8,
-   "selisih": 127.98
+   "nama": "★ Sport Gloves | Pandora's Box (Field-Tested)",
+   "ubah": 15.7,
+   "selisih": 681.25
+  },
+  {
+   "pasar": "cs2",
+   "nama": "Glock-18 | Fade (Factory New)",
+   "ubah": 13.5,
+   "selisih": 205.01
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Karambit | Doppler (Factory New)",
+   "ubah": 6.2,
+   "selisih": 75.63
   }
  ]
 }
