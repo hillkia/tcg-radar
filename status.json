@@ -1,49 +1,50 @@
 {
- "waktu": "2026-12-21T03:51:57+00:00",
+ "waktu": "2026-12-21T20:53:37+00:00",
  "hasil": "berhasil",
- "potret": 263,
- "barang": 260,
+ "potret": 264,
+ "barang": 200,
  "hidup": [
-  "pokemon",
   "mtg",
   "cs2",
   "arttoy",
   "onepiece"
  ],
- "mati": {},
- "total_potret": 263,
- "naik": 5,
+ "mati": {
+  "pokemon": "pokemontcg.io: HTTP Error 502: Bad Gateway (5 percobaan)"
+ },
+ "total_potret": 264,
+ "naik": 14,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Fruit Series Figure Sealed Bag in Open Box",
-   "ubah": 724.0,
-   "selisih": 123.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
+   "pasar": "onepiece",
+   "nama": "Roronoa Zoro OP12-020 ONE PIECE Tcg Card Game NM GREEN Leader",
+   "ubah": 117.6,
+   "selisih": 7.0
   },
   {
    "pasar": "onepiece",
-   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
-   "ubah": 7.0,
+   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
+   "ubah": 71.9,
+   "selisih": 5.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
+   "ubah": 40.0,
    "selisih": 6.0
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Doppler (Factory New)",
-   "ubah": 4.4,
-   "selisih": 82.49
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 33.4,
+   "selisih": 5.0
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Vice (Minimal Wear)",
-   "ubah": 2.4,
-   "selisih": 32.39
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
+   "ubah": 25.0,
+   "selisih": 4.0
   }
  ]
 }
