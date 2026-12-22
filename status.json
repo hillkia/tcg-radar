@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-22T05:26:43+00:00",
+ "waktu": "2026-12-22T18:53:41+00:00",
  "hasil": "berhasil",
- "potret": 265,
+ "potret": 266,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,33 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 265,
- "naik": 4,
+ "total_potret": 266,
+ "naik": 6,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "cs2",
-   "nama": "AWP | Desert Hydra (Factory New)",
-   "ubah": 10.6,
-   "selisih": 232.42
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
+   "ubah": 53.6,
+   "selisih": 15.0
+  },
+  {
+   "pasar": "onepiece",
+   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
+   "ubah": 37.3,
+   "selisih": 25.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
-   "ubah": 10.0,
-   "selisih": 1.0
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 12.5,
+   "selisih": 2.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ M9 Bayonet | Doppler (Factory New)",
-   "ubah": 6.3,
-   "selisih": 90.97
+   "nama": "Glock-18 | Fade (Factory New)",
+   "ubah": 11.8,
+   "selisih": 204.16
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Fade (Factory New)",
-   "ubah": 1.2,
-   "selisih": 27.24
+   "pasar": "mtg",
+   "nama": "Gaea's Cradle (USG)",
+   "ubah": 3.2,
+   "selisih": 53.3
   }
  ]
 }
