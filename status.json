@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-22T18:53:41+00:00",
+ "waktu": "2026-12-23T04:41:45+00:00",
  "hasil": "berhasil",
- "potret": 266,
- "barang": 260,
+ "potret": 267,
+ "barang": 220,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 266,
- "naik": 6,
+ "total_potret": 267,
+ "naik": 5,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
-   "ubah": 53.6,
-   "selisih": 15.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "One Piece TCG Card Booster Box OP-01 OP-05 OP-13 OP-14 Japanese Sealed",
-   "ubah": 37.3,
-   "selisih": 25.0
+   "pasar": "cs2",
+   "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
+   "ubah": 11.1,
+   "selisih": 270.18
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 12.5,
-   "selisih": 2.0
+   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
+   "ubah": 10.0,
+   "selisih": 1.0
   },
   {
    "pasar": "cs2",
-   "nama": "Glock-18 | Fade (Factory New)",
-   "ubah": 11.8,
-   "selisih": 204.16
+   "nama": "★ Sport Gloves | Superconductor (Field-Tested)",
+   "ubah": 8.2,
+   "selisih": 163.85
   },
   {
-   "pasar": "mtg",
-   "nama": "Gaea's Cradle (USG)",
-   "ubah": 3.2,
-   "selisih": 53.3
+   "pasar": "cs2",
+   "nama": "★ Sport Gloves | Vice (Minimal Wear)",
+   "ubah": 5.4,
+   "selisih": 75.67
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ StatTrak™ Butterfly Knife | Fade (Factory New)",
+   "ubah": 2.6,
+   "selisih": 46.78
   }
  ]
 }
