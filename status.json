@@ -1,8 +1,8 @@
 {
- "waktu": "2026-12-23T04:41:45+00:00",
+ "waktu": "2026-12-23T18:46:38+00:00",
  "hasil": "berhasil",
- "potret": 267,
- "barang": 220,
+ "potret": 268,
+ "barang": 260,
  "hidup": [
   "pokemon",
   "mtg",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 267,
- "naik": 5,
+ "total_potret": 268,
+ "naik": 12,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "cs2",
-   "nama": "★ Specialist Gloves | Emerald Web (Field-Tested)",
-   "ubah": 11.1,
-   "selisih": 270.18
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
+   "ubah": 43.3,
+   "selisih": 13.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
-   "ubah": 10.0,
-   "selisih": 1.0
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 31.3,
+   "selisih": 5.0
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Superconductor (Field-Tested)",
-   "ubah": 8.2,
-   "selisih": 163.85
+   "pasar": "onepiece",
+   "nama": "One Piece ZHU LANG 4 Spicy Waifu 16 Pack Booster Box Trading Card's TCG 2026",
+   "ubah": 29.8,
+   "selisih": 8.5
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Vice (Minimal Wear)",
-   "ubah": 5.4,
-   "selisih": 75.67
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Have A Seat Series Vinyl Plush Figure Toys Dolls",
+   "ubah": 25.0,
+   "selisih": 4.0
   },
   {
-   "pasar": "cs2",
-   "nama": "★ StatTrak™ Butterfly Knife | Fade (Factory New)",
-   "ubah": 2.6,
-   "selisih": 46.78
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 25.0,
+   "selisih": 4.0
   }
  ]
 }
