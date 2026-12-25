@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-24T18:25:47+00:00",
+ "waktu": "2026-12-25T04:32:14+00:00",
  "hasil": "berhasil",
- "potret": 270,
+ "potret": 271,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 270,
- "naik": 8,
+ "total_potret": 271,
+ "naik": 10,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
-   "ubah": 40.0,
-   "selisih": 6.0
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Specialist Gloves | Crimson Kimono (Field-Tested)",
-   "ubah": 17.2,
-   "selisih": 372.44
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 255.7,
+   "selisih": 46.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 12.5,
-   "selisih": 2.0
+   "nama": "POP MART Labubu The Monsters Kow Yokoyama Ma.K. Series Figure Sealed Bag OpenBox",
+   "ubah": 130.9,
+   "selisih": 17.0
   },
   {
    "pasar": "cs2",
-   "nama": "StatTrak™ AK-47 | Vulcan (Factory New)",
-   "ubah": 11.1,
-   "selisih": 157.16
+   "nama": "★ Butterfly Knife | Fade (Factory New)",
+   "ubah": 14.8,
+   "selisih": 351.21
+  },
+  {
+   "pasar": "cs2",
+   "nama": "AWP | Desert Hydra (Factory New)",
+   "ubah": 10.1,
+   "selisih": 243.89
   },
   {
    "pasar": "cs2",
    "nama": "★ Driver Gloves | Crimson Weave (Field-Tested)",
-   "ubah": 10.8,
-   "selisih": 153.84
+   "ubah": 9.7,
+   "selisih": 152.41
   }
  ]
 }
