@@ -1,50 +1,49 @@
 {
- "waktu": "2026-12-27T04:10:14+00:00",
+ "waktu": "2026-12-27T17:52:16+00:00",
  "hasil": "berhasil",
- "potret": 275,
- "barang": 200,
+ "potret": 276,
+ "barang": 260,
  "hidup": [
+  "pokemon",
   "mtg",
   "cs2",
   "arttoy",
   "onepiece"
  ],
- "mati": {
-  "pokemon": "pokemontcg.io: HTTP Error 503: Service Unavailable (5 percobaan)"
- },
- "total_potret": 275,
- "naik": 6,
+ "mati": {},
+ "total_potret": 276,
+ "naik": 5,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 233.5,
-   "selisih": 42.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
-   "ubah": 71.9,
-   "selisih": 5.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 50.1,
+   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
+   "ubah": 45.5,
    "selisih": 5.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Butterfly Knife",
-   "ubah": 8.9,
-   "selisih": 126.07
+   "nama": "★ Sport Gloves | Vice (Minimal Wear)",
+   "ubah": 23.3,
+   "selisih": 347.95
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Skeleton Knife | Doppler (Factory New)",
+   "ubah": 8.3,
+   "selisih": 107.67
+  },
+  {
+   "pasar": "cs2",
+   "nama": "M4A4 | Poseidon (Factory New)",
+   "ubah": 7.3,
+   "selisih": 162.32
   },
   {
    "pasar": "cs2",
    "nama": "★ Butterfly Knife | Slaughter (Minimal Wear)",
-   "ubah": 2.5,
-   "selisih": 30.68
+   "ubah": 2.4,
+   "selisih": 30.67
   }
  ]
 }
