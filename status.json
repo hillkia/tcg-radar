@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-27T17:52:16+00:00",
+ "waktu": "2026-12-28T04:39:23+00:00",
  "hasil": "berhasil",
- "potret": 276,
+ "potret": 277,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 276,
- "naik": 5,
+ "total_potret": 277,
+ "naik": 6,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART x Labubu The Monsters Almost Hidden Series Figure Sealed Bag Open Box",
-   "ubah": 45.5,
+   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
+   "ubah": 50.1,
    "selisih": 5.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Sport Gloves | Vice (Minimal Wear)",
-   "ubah": 23.3,
-   "selisih": 347.95
+   "nama": "★ Sport Gloves | Pandora's Box (Field-Tested)",
+   "ubah": 14.5,
+   "selisih": 784.54
   },
   {
    "pasar": "cs2",
-   "nama": "★ Skeleton Knife | Doppler (Factory New)",
-   "ubah": 8.3,
-   "selisih": 107.67
+   "nama": "★ Butterfly Knife | Fade (Factory New)",
+   "ubah": 5.4,
+   "selisih": 145.13
   },
   {
    "pasar": "cs2",
-   "nama": "M4A4 | Poseidon (Factory New)",
-   "ubah": 7.3,
-   "selisih": 162.32
+   "nama": "★ Karambit | Doppler (Factory New)",
+   "ubah": 5.2,
+   "selisih": 63.9
   },
   {
-   "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Slaughter (Minimal Wear)",
-   "ubah": 2.4,
-   "selisih": 30.67
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Cat Mode On Series Vinyl Plush Dolls in Open Box",
+   "ubah": 3.6,
+   "selisih": 1.0
   }
  ]
 }
