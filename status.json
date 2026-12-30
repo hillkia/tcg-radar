@@ -1,37 +1,26 @@
 {
- "waktu": "2026-12-29T19:43:32+00:00",
+ "waktu": "2026-12-30T04:50:59+00:00",
  "hasil": "berhasil",
- "potret": 280,
- "barang": 220,
+ "potret": 281,
+ "barang": 200,
  "hidup": [
-  "pokemon",
   "mtg",
   "cs2",
   "arttoy",
   "onepiece"
  ],
- "mati": {},
- "total_potret": 280,
- "naik": 3,
+ "mati": {
+  "pokemon": "pokemontcg.io: HTTP Error 502: Bad Gateway (5 percobaan)"
+ },
+ "total_potret": 281,
+ "naik": 1,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Slaughter (Factory New)",
-   "ubah": 9.6,
-   "selisih": 161.38
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Gamma Doppler (Factory New)",
-   "ubah": 6.4,
-   "selisih": 110.25
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Slingshot (Minimal Wear)",
-   "ubah": 2.0,
-   "selisih": 25.94
+   "nama": "★ Sport Gloves | Nocts (Minimal Wear)",
+   "ubah": 16.0,
+   "selisih": 191.6
   }
  ]
 }
