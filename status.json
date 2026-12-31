@@ -1,7 +1,7 @@
 {
- "waktu": "2026-12-31T04:55:06+00:00",
+ "waktu": "2026-12-31T19:37:39+00:00",
  "hasil": "berhasil",
- "potret": 283,
+ "potret": 284,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,39 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 283,
- "naik": 8,
+ "total_potret": 284,
+ "naik": 7,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
-   "ubah": 71.9,
-   "selisih": 5.0
-  },
-  {
-   "pasar": "onepiece",
-   "nama": "Monkey.D.Luffy PRB02-005 SR Foil  - One Piece TCG English Card Near Mint",
-   "ubah": 32.4,
-   "selisih": 2.91
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
+   "ubah": 40.0,
+   "selisih": 6.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
-   "ubah": 20.0,
+   "nama": "Authentic POP MART Labubu The Monsters Big Into Energy Series Vinyl Plush Dolls",
+   "ubah": 31.3,
+   "selisih": 5.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 12.5,
    "selisih": 2.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Butterfly Knife | Marble Fade (Factory New)",
-   "ubah": 6.5,
-   "selisih": 83.25
+   "nama": "★ M9 Bayonet | Doppler (Factory New)",
+   "ubah": 8.7,
+   "selisih": 134.73
   },
   {
    "pasar": "cs2",
-   "nama": "★ Karambit | Fade (Factory New)",
-   "ubah": 3.6,
-   "selisih": 72.24
+   "nama": "★ Sport Gloves | Vice (Minimal Wear)",
+   "ubah": 6.1,
+   "selisih": 80.63
   }
  ]
 }
