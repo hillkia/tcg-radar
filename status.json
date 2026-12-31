@@ -1,50 +1,49 @@
 {
- "waktu": "2026-12-30T19:10:10+00:00",
+ "waktu": "2026-12-31T04:55:06+00:00",
  "hasil": "berhasil",
- "potret": 282,
- "barang": 200,
+ "potret": 283,
+ "barang": 260,
  "hidup": [
+  "pokemon",
   "mtg",
   "cs2",
   "arttoy",
   "onepiece"
  ],
- "mati": {
-  "pokemon": "pokemontcg.io: HTTP Error 500: Internal Server Error (5 percobaan)"
- },
- "total_potret": 282,
- "naik": 6,
+ "mati": {},
+ "total_potret": 283,
+ "naik": 8,
  "catatan": "",
  "naik_teratas": [
   {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
-  },
-  {
-   "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
-   "ubah": 12.5,
-   "selisih": 2.0
+   "pasar": "onepiece",
+   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
+   "ubah": 71.9,
+   "selisih": 5.0
   },
   {
    "pasar": "onepiece",
-   "nama": "One Piece TCG Monkey D Luffy P-161 4th Anniversary Promo Parallel EN NM",
-   "ubah": 8.0,
-   "selisih": 1.0
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Hedge Maze (Field-Tested)",
-   "ubah": 7.4,
-   "selisih": 388.65
+   "nama": "Monkey.D.Luffy PRB02-005 SR Foil  - One Piece TCG English Card Near Mint",
+   "ubah": 32.4,
+   "selisih": 2.91
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Secret Gallery Series Figure Sealed Bag in Open Box",
-   "ubah": 7.1,
-   "selisih": 1.0
+   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
+   "ubah": 20.0,
+   "selisih": 2.0
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Butterfly Knife | Marble Fade (Factory New)",
+   "ubah": 6.5,
+   "selisih": 83.25
+  },
+  {
+   "pasar": "cs2",
+   "nama": "★ Karambit | Fade (Factory New)",
+   "ubah": 3.6,
+   "selisih": 72.24
   }
  ]
 }
