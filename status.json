@@ -1,7 +1,7 @@
 {
- "waktu": "2027-01-01T05:15:21+00:00",
+ "waktu": "2027-01-01T19:33:57+00:00",
  "hasil": "berhasil",
- "potret": 285,
+ "potret": 286,
  "barang": 260,
  "hidup": [
   "pokemon",
@@ -11,33 +11,39 @@
   "onepiece"
  ],
  "mati": {},
- "total_potret": 285,
- "naik": 4,
+ "total_potret": 286,
+ "naik": 12,
  "catatan": "",
  "naik_teratas": [
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu THE MONSTERS COCA-COLA SERIES-Vinyl Face Plush Figure Plush Doll",
-   "ubah": 520.2,
-   "selisih": 130.0
+   "nama": "POP MART x Labubu The Monsters Fruit Series Figure Sealed Bag in Open Box",
+   "ubah": 724.0,
+   "selisih": 123.0
   },
   {
    "pasar": "arttoy",
-   "nama": "POP MART Labubu The Monsters Wacky Mart Series Confirmed Figure Doll Toy",
-   "ubah": 44.5,
-   "selisih": 4.0
+   "nama": "POP MART Labubu The Monsters Pin For Love Series Mini Plush Pendant Figure Doll",
+   "ubah": 300.2,
+   "selisih": 48.0
+  },
+  {
+   "pasar": "onepiece",
+   "nama": "Monkey.D.Luffy ST21-001 ONE PIECE Tcg Card Game NM RED Leader",
+   "ubah": 71.9,
+   "selisih": 5.0
+  },
+  {
+   "pasar": "arttoy",
+   "nama": "POP MART Labubu The Monsters 1:00 A.M. Series Confirmed Blind Box Figure Doll",
+   "ubah": 50.1,
+   "selisih": 5.0
   },
   {
    "pasar": "cs2",
-   "nama": "★ Karambit | Gamma Doppler (Factory New)",
-   "ubah": 7.6,
-   "selisih": 119.95
-  },
-  {
-   "pasar": "cs2",
-   "nama": "★ Sport Gloves | Vice (Minimal Wear)",
-   "ubah": 5.7,
-   "selisih": 79.49
+   "nama": "★ Butterfly Knife | Doppler (Factory New)",
+   "ubah": 12.4,
+   "selisih": 274.06
   }
  ]
 }
